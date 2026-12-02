@@ -1,0 +1,51 @@
+{
+  "iptv_full": {
+    "total": 11441,
+    "already_chinese": 0,
+    "known": 688,
+    "generic": 7087,
+    "unchanged": 3666,
+    "lines_orig": 23804,
+    "lines_new": 23804,
+    "url_mismatch_lines": 0,
+    "empty_display": 0,
+    "group_latin_remaining": 0,
+    "changed": 7775,
+    "translated_pct": 67.96,
+    "unmapped_groups": {},
+    "lines_equal": true,
+    "extinf_count": 11441
+  },
+  "tdt": {
+    "lines_orig": 3311,
+    "lines_new": 3311,
+    "lines_equal": true,
+    "url_mismatch_lines": 0,
+    "empty_display": 0,
+    "extinf_count": 1626
+  },
+  "freetv": {
+    "lines_orig": 4381,
+    "lines_new": 4381,
+    "lines_equal": true,
+    "url_mismatch_lines": 0,
+    "empty_display": 0,
+    "extinf_count": 2190
+  },
+  "lilei": {
+    "lines_orig": 1587,
+    "lines_new": 1587,
+    "lines_equal": true,
+    "url_mismatch_lines": 0,
+    "empty_display": 0,
+    "extinf_count": 788
+  },
+  "pluto": {
+    "lines_orig": 6225,
+    "lines_new": 6225,
+    "lines_equal": true,
+    "url_mismatch_lines": 0,
+    "empty_display": 0,
+    "extinf_count": 3112
+  }
+}
