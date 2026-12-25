@@ -1,8 +1,40 @@
 {
-  "version": 11,
+  "version": 12,
   "file": "bundle.b64",
-  "iv": "189LcmBXR7SUULJD",
-  "sha256": "c4d2a1fe95cbf91415965fdd9834c317a6c0a31eac2ae2f9cb692a188b14f613",
-  "size": 319365,
-  "publishedAt": "2026-12-25T09:50:44Z"
+  "iv": "fSxPX/DK5BwHpuOM",
+  "sha256": "dab2a649b66d737328563f948a5f791ec4be7a8ed5467382d5baf1da949f0cb5",
+  "size": 28144,
+  "publishedAt": "2026-12-25T10:01:49Z",
+  "videos": [
+    {
+      "idx": 0,
+      "id": "FM5rUTOtbrc",
+      "title": "chat in English & wrap presents with me!",
+      "channel": "English with Evie",
+      "duration": "27:57",
+      "durationSec": 1677,
+      "date": "20261224",
+      "pack": {
+        "file": "packs/FM5rUTOtbrc.b64",
+        "iv": "MDf0aIrQie3wN5qT",
+        "sha256": "b199393403f99217f7b9019858ab15cf7b9260329269a3c59878905a5a99b323",
+        "size": 170333
+      }
+    },
+    {
+      "idx": 1,
+      "id": "Fdjri_v_T58",
+      "title": "learn English with my makeup routine",
+      "channel": "English with Evie",
+      "duration": "27:28",
+      "durationSec": 1648,
+      "date": "20261023",
+      "pack": {
+        "file": "packs/Fdjri_v_T58.b64",
+        "iv": "G8u48l2RQ3Crv6mI",
+        "sha256": "3b191b64844cc00850b24d267413da45309e72e17f24129bef6a6d5abbd9f07f",
+        "size": 145713
+      }
+    }
+  ]
 }
