@@ -1,8 +1,8 @@
 {
-  "version": 7,
+  "version": 8,
   "file": "bundle.b64",
-  "iv": "/D3LuYMZLCg4Li5E",
-  "sha256": "eb11a708f064f85a7c95480526f7c23029e5bb56028451b065ee4db4b8307411",
-  "size": 271726,
-  "publishedAt": "2026-12-25T03:14:59Z"
+  "iv": "+hIySZF2ynmNHQKo",
+  "sha256": "9a21e829231fd2a292db4f47e362bbdbffc6a46e0ab887ba8717e5a54ef3d85c",
+  "size": 279782,
+  "publishedAt": "2026-12-25T03:23:57Z"
 }
