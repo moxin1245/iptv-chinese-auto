@@ -1,10 +1,10 @@
 {
-  "version": 12,
+  "version": 13,
   "file": "bundle.b64",
-  "iv": "fSxPX/DK5BwHpuOM",
-  "sha256": "dab2a649b66d737328563f948a5f791ec4be7a8ed5467382d5baf1da949f0cb5",
-  "size": 28144,
-  "publishedAt": "2026-12-25T10:01:49Z",
+  "iv": "jLOQ2x3ogM2pyCow",
+  "sha256": "33da2bb3a577ab2ee45a76deeeebc2f96d3d9c73f16b6dbcf8c1fefe1677db39",
+  "size": 29276,
+  "publishedAt": "2026-12-25T23:10:53Z",
   "videos": [
     {
       "idx": 0,
@@ -16,8 +16,8 @@
       "date": "20261224",
       "pack": {
         "file": "packs/FM5rUTOtbrc.b64",
-        "iv": "MDf0aIrQie3wN5qT",
-        "sha256": "b199393403f99217f7b9019858ab15cf7b9260329269a3c59878905a5a99b323",
+        "iv": "XLBRwNtq/nyb5zyn",
+        "sha256": "2bd9643ea000a6b08548d6c12052f8da6731d1b20270ac39e6540b91dcf44b92",
         "size": 170333
       }
     },
@@ -31,9 +31,129 @@
       "date": "20261023",
       "pack": {
         "file": "packs/Fdjri_v_T58.b64",
-        "iv": "G8u48l2RQ3Crv6mI",
-        "sha256": "3b191b64844cc00850b24d267413da45309e72e17f24129bef6a6d5abbd9f07f",
+        "iv": "auQiVBvn/kjxsW8L",
+        "sha256": "dbd9bcb8756280470bebe3ccb27a0effbb8830738bb0c7d51b8d5e9e6f4eb101",
         "size": 145713
+      }
+    },
+    {
+      "idx": 2,
+      "id": "jUOGfhswxVI",
+      "title": "learn English with my morning routine",
+      "channel": "English with Evie",
+      "duration": "18:12",
+      "durationSec": 1092,
+      "date": "20261213",
+      "pack": {
+        "file": "packs/jUOGfhswxVI.b64",
+        "iv": "Uf2zTx4xL3Hz5nou",
+        "sha256": "2d0ceec97a76527f1a41d0f2d71a58b958e05d9baba2e67fab864037c616fbe4",
+        "size": 120442
+      }
+    },
+    {
+      "idx": 3,
+      "id": "Fx8WuhG6q3s",
+      "title": "how you can learn English in 2027",
+      "channel": "English with Evie",
+      "duration": "26:27",
+      "durationSec": 1587,
+      "date": "20261128",
+      "pack": {
+        "file": "packs/Fx8WuhG6q3s.b64",
+        "iv": "yfetX4MhdkGpi3p3",
+        "sha256": "7daa13b5b791ce0334bb52a2b9ca4d25e86a7e36816464bb194d5b423a2a42b4",
+        "size": 158362
+      }
+    },
+    {
+      "idx": 4,
+      "id": "X90Z02hojbc",
+      "title": "learn English on vacation with me",
+      "channel": "English with Evie",
+      "duration": "17:01",
+      "durationSec": 1021,
+      "date": "20261113",
+      "pack": {
+        "file": "packs/X90Z02hojbc.b64",
+        "iv": "S6OfcrvMIKGxnJUy",
+        "sha256": "45ac1d45f1ef4a3c0cabf46a23cda6802f5e4629e492c7689727af1f3ec2cf9e",
+        "size": 97014
+      }
+    },
+    {
+      "idx": 5,
+      "id": "wOHrMYlkk10",
+      "title": "45 minutes of British English practice",
+      "channel": "English with Evie",
+      "duration": "43:55",
+      "durationSec": 2635,
+      "date": "20261106",
+      "pack": {
+        "file": "packs/wOHrMYlkk10.b64",
+        "iv": "W467CNSNGJPWuH5g",
+        "sha256": "f11af50e955573ae15f6209719a9844dee376f7f424caec5e31eb348a88ff9ca",
+        "size": 258546
+      }
+    },
+    {
+      "idx": 6,
+      "id": "AHMWfm4A5WE",
+      "title": "an autumn vlog in Vancouver, Canada",
+      "channel": "English with Evie",
+      "duration": "15:54",
+      "durationSec": 954,
+      "date": "20261030",
+      "pack": {
+        "file": "packs/AHMWfm4A5WE.b64",
+        "iv": "nU28WkGZuPlfyHs3",
+        "sha256": "785195e9456e1c33023262d6eea1f52da8613bdc6556a67037dce64b7464998d",
+        "size": 92376
+      }
+    },
+    {
+      "idx": 7,
+      "id": "54_c6HjgcNQ",
+      "title": "what does 'posh' really mean?",
+      "channel": "English with Evie",
+      "duration": "21:14",
+      "durationSec": 1274,
+      "date": "20261017",
+      "pack": {
+        "file": "packs/54_c6HjgcNQ.b64",
+        "iv": "hXGZRMcC72MYniLu",
+        "sha256": "736f32c7061a342e4751a580f70765f4232137bdef5dd4de54381f13dfe701cd",
+        "size": 135418
+      }
+    },
+    {
+      "idx": 8,
+      "id": "xrMUxY5i71w",
+      "title": "my first week living in Canada",
+      "channel": "English with Evie",
+      "duration": "23:33",
+      "durationSec": 1413,
+      "date": "20261009",
+      "pack": {
+        "file": "packs/xrMUxY5i71w.b64",
+        "iv": "9bSJPdDDntX+OGe5",
+        "sha256": "e3856b2c523ddea5ab16104dd0dda19e85c3f3ff4eede6da6446e90417a90339",
+        "size": 135733
+      }
+    },
+    {
+      "idx": 9,
+      "id": "VNKmbcQzAsQ",
+      "title": "pack with me to move abroad   🇨🇦",
+      "channel": "English with Evie",
+      "duration": "15:11",
+      "durationSec": 911,
+      "date": "20261002",
+      "pack": {
+        "file": "packs/VNKmbcQzAsQ.b64",
+        "iv": "2WUNEifiRkryC/du",
+        "sha256": "16e738e1895745c663e6d5ca7f0b91e3ae7241512529ab186ae5a3fe286a11fd",
+        "size": 91806
       }
     }
   ]
