@@ -1,10 +1,10 @@
 {
-  "version": 22,
+  "version": 23,
   "file": "bundle.b64",
-  "iv": "b+u7H+oqVOGKTmqI",
-  "sha256": "93ca5d61166d9892c67e7cb9f4e0e2bdf547ef2432bd7e20c475912f89f3e0c0",
-  "size": 38297,
-  "publishedAt": "2026-12-26T09:53:25Z",
+  "iv": "oP6t//Lm7v+zXWqi",
+  "sha256": "c704546b34386d445e87e02926df33d8a96a699034eaddad2608363184d45a31",
+  "size": 38790,
+  "publishedAt": "2026-12-26T12:11:57Z",
   "videos": [
     {
       "idx": 0,
@@ -634,6 +634,66 @@
         "iv": "F3otLbSmJp1tqgrW",
         "sha256": "b08f057bc4b7feaa6050d310ecc63b7ea07f2faca4476bd82e087c9c05ee8a0b",
         "size": 154904
+      }
+    },
+    {
+      "idx": 42,
+      "id": "DXYzA5J1y6k",
+      "title": "Learn English with My Everyday Makeup Routine | Slow British English",
+      "channel": "English with Evie",
+      "duration": "17:37",
+      "durationSec": 1057,
+      "date": "20260204",
+      "pack": {
+        "file": "packs/DXYzA5J1y6k.b64",
+        "iv": "SIfMh8VmJaUQZXj/",
+        "sha256": "59285e305282fe144b62fe06d3a471be8848d6f86b8769cfee1f10fc44058338",
+        "size": 91090
+      }
+    },
+    {
+      "idx": 43,
+      "id": "rgo3ukFdDK0",
+      "title": "A Stormy Day in England | Slow English Vlog",
+      "channel": "English with Evie",
+      "duration": "10:02",
+      "durationSec": 602,
+      "date": "20260128",
+      "pack": {
+        "file": "packs/rgo3ukFdDK0.b64",
+        "iv": "i+x7pfdUUjCftyMu",
+        "sha256": "48a9154286551a1fcf421ceeb614d950988693c0cf92ec2b0c666238471915c8",
+        "size": 54030
+      }
+    },
+    {
+      "idx": 44,
+      "id": "YgFpHp9D07Q",
+      "title": "read in English with me | A Christmas Carol",
+      "channel": "English with Evie",
+      "duration": "48:09",
+      "durationSec": 2889,
+      "date": "20261204",
+      "pack": {
+        "file": "packs/YgFpHp9D07Q.b64",
+        "iv": "mtx/Vb8Z2h48UmEB",
+        "sha256": "10d16a3a35f7ee7b19bcefb978b0764d9cc4257640911743445eca861ff35b58",
+        "size": 280715
+      }
+    },
+    {
+      "idx": 45,
+      "id": "P1bU5I6KnpQ",
+      "title": "learn English while you sleep ✨",
+      "channel": "English with Evie",
+      "duration": "104:10",
+      "durationSec": 6250,
+      "date": "20261121",
+      "pack": {
+        "file": "packs/P1bU5I6KnpQ.b64",
+        "iv": "XHxVm8sx/9YiwWsm",
+        "sha256": "7f8994b1f164eecbf1c938bf15c1fe13f445c286efa2f66b3954c6a7131d6473",
+        "size": 249312
       }
     }
   ]
