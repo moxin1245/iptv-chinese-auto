@@ -1,10 +1,10 @@
 {
-  "version": 18,
+  "version": 19,
   "file": "bundle.b64",
-  "iv": "T3+AVJwQj3aCLmku",
-  "sha256": "e529c141d5cebc34a00c12d3c21d6257925de114225f5e9362584144af6b4c33",
-  "size": 34302,
-  "publishedAt": "2026-12-26T01:46:03Z",
+  "iv": "8hLah+y8NRWJ9OJx",
+  "sha256": "3d57db4c3a67fc844fb9dab4991ec69f98c6d1e1f399d88cabf086371e6acb0d",
+  "size": 35360,
+  "publishedAt": "2026-12-26T02:34:50Z",
   "videos": [
     {
       "idx": 0,
@@ -274,6 +274,126 @@
         "iv": "Uk1WyagwTDdzQLJy",
         "sha256": "28ce98d709b3dfbebc031b6a72676b4464ac7f675f419dad272ea65e97a485d4",
         "size": 129770
+      }
+    },
+    {
+      "idx": 18,
+      "id": "ePZJcyI46T8",
+      "title": "a cosy day at home in the UK",
+      "channel": "English with Evie",
+      "duration": "13:20",
+      "durationSec": 800,
+      "date": "20260731",
+      "pack": {
+        "file": "packs/ePZJcyI46T8.b64",
+        "iv": "CLDW4mnu7XxnkPJG",
+        "sha256": "457eff30c52abeec76c772361c3bcc6694cfdbab16328e4689ef059d473540c7",
+        "size": 84792
+      }
+    },
+    {
+      "idx": 19,
+      "id": "3kaql-QJgrA",
+      "title": "Can Adults Learn a New Language?",
+      "channel": "English with Evie",
+      "duration": "25:43",
+      "durationSec": 1543,
+      "date": "20260724",
+      "pack": {
+        "file": "packs/3kaql-QJgrA.b64",
+        "iv": "uqV2iKa/dNm0DKf+",
+        "sha256": "18008212d27ac09eddd9d38c7cc75aee55034967e14c4963d5f2c9122e317eaa",
+        "size": 156057
+      }
+    },
+    {
+      "idx": 20,
+      "id": "KRH8bRvrU6Q",
+      "title": "A Day in The Lizard Village, UK",
+      "channel": "English with Evie",
+      "duration": "14:04",
+      "durationSec": 844,
+      "date": "20260717",
+      "pack": {
+        "file": "packs/KRH8bRvrU6Q.b64",
+        "iv": "4zjkPlv2H5SsI7XB",
+        "sha256": "9706e56124a0a334329e88a2f2277b24a67e13a8d45a4afb6050c80d69473ff5",
+        "size": 87325
+      }
+    },
+    {
+      "idx": 21,
+      "id": "iJ53c1zKgr8",
+      "title": "I stayed in a 5* hotel in London",
+      "channel": "English with Evie",
+      "duration": "17:34",
+      "durationSec": 1054,
+      "date": "20260710",
+      "pack": {
+        "file": "packs/iJ53c1zKgr8.b64",
+        "iv": "8MP8wCfBKsnL9ZjQ",
+        "sha256": "50184df6afc27c4c767a6608da9314e0c3b3ebeb654dc3c8faf706c8af88ae49",
+        "size": 116292
+      }
+    },
+    {
+      "idx": 22,
+      "id": "GbQ5TWnIBeA",
+      "title": "Do Extroverts Speak Better English? | The English Podcast",
+      "channel": "English with Evie",
+      "duration": "17:26",
+      "durationSec": 1046,
+      "date": "20260707",
+      "pack": {
+        "file": "packs/GbQ5TWnIBeA.b64",
+        "iv": "88xdnudvYPjubICw",
+        "sha256": "edb52e3a84c00553d988ca24efb9be3239cd046fe6db3e200c1aec5871c28b2d",
+        "size": 115200
+      }
+    },
+    {
+      "idx": 23,
+      "id": "lvEC6xjsx3k",
+      "title": "A Day in London during the Heatwave",
+      "channel": "English with Evie",
+      "duration": "13:02",
+      "durationSec": 782,
+      "date": "20260703",
+      "pack": {
+        "file": "packs/lvEC6xjsx3k.b64",
+        "iv": "JT9MQCMzm6hq033O",
+        "sha256": "87684963ddcb20d806b2e81aa12c9f293862df99f041b699ae7464af6dad232d",
+        "size": 91820
+      }
+    },
+    {
+      "idx": 24,
+      "id": "obQgWiSX8tY",
+      "title": "How to study English as a busy person  | The English Podcast",
+      "channel": "English with Evie",
+      "duration": "15:45",
+      "durationSec": 945,
+      "date": "20260626",
+      "pack": {
+        "file": "packs/obQgWiSX8tY.b64",
+        "iv": "5FyZVs4jbBVLRxdS",
+        "sha256": "9e915603157f753950bd49a72bd5f37d77ddec0215482965ccc57b6bc9cb4e76",
+        "size": 100024
+      }
+    },
+    {
+      "idx": 25,
+      "id": "uM085BxzJQI",
+      "title": "Set Up My iPad with Me | Unboxing and Tour",
+      "channel": "English with Evie",
+      "duration": "11:50",
+      "durationSec": 710,
+      "date": "20260619",
+      "pack": {
+        "file": "packs/uM085BxzJQI.b64",
+        "iv": "XXSuBIjIwqu610Fq",
+        "sha256": "e8a7ce0e151eea7164130136c56e6b7daf8294ef81ed745c1397e2e26465ed4c",
+        "size": 85851
       }
     }
   ]
