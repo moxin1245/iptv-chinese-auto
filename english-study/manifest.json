@@ -1,10 +1,10 @@
 {
-  "version": 23,
+  "version": 24,
   "file": "bundle.b64",
-  "iv": "oP6t//Lm7v+zXWqi",
-  "sha256": "c704546b34386d445e87e02926df33d8a96a699034eaddad2608363184d45a31",
-  "size": 38790,
-  "publishedAt": "2026-12-26T12:11:57Z",
+  "iv": "yRX7/7VqGSWsgnMc",
+  "sha256": "1ce69e6fbae8860abfdeffad0f50c8f5afb2131d8bfb7cdfce599041ccaeca07",
+  "size": 38795,
+  "publishedAt": "2026-12-26T12:14:30Z",
   "videos": [
     {
       "idx": 0,
@@ -646,8 +646,8 @@
       "date": "20260204",
       "pack": {
         "file": "packs/DXYzA5J1y6k.b64",
-        "iv": "SIfMh8VmJaUQZXj/",
-        "sha256": "59285e305282fe144b62fe06d3a471be8848d6f86b8769cfee1f10fc44058338",
+        "iv": "Vqga9YYB5c4vD+Zg",
+        "sha256": "3718fef82074ebe5a6b8a6cad0e63c73ff4ed0da4af7713fe9cb08891180d097",
         "size": 91090
       }
     },
@@ -661,8 +661,8 @@
       "date": "20260128",
       "pack": {
         "file": "packs/rgo3ukFdDK0.b64",
-        "iv": "i+x7pfdUUjCftyMu",
-        "sha256": "48a9154286551a1fcf421ceeb614d950988693c0cf92ec2b0c666238471915c8",
+        "iv": "eZpmrDenixsmjTtZ",
+        "sha256": "11bac1fbb33b6b429ce7b5869394357d7e2df30b3f55d0d315337335fe07d630",
         "size": 54030
       }
     },
@@ -676,8 +676,8 @@
       "date": "20261204",
       "pack": {
         "file": "packs/YgFpHp9D07Q.b64",
-        "iv": "mtx/Vb8Z2h48UmEB",
-        "sha256": "10d16a3a35f7ee7b19bcefb978b0764d9cc4257640911743445eca861ff35b58",
+        "iv": "ygie7bYBj0wNzw6P",
+        "sha256": "85220a5b22dd652564ca100237b049ed501e02e2b8a1ed928d6f12d6ceb8256c",
         "size": 280715
       }
     },
@@ -691,8 +691,8 @@
       "date": "20261121",
       "pack": {
         "file": "packs/P1bU5I6KnpQ.b64",
-        "iv": "XHxVm8sx/9YiwWsm",
-        "sha256": "7f8994b1f164eecbf1c938bf15c1fe13f445c286efa2f66b3954c6a7131d6473",
+        "iv": "U3xmJTUTEEgMtgPG",
+        "sha256": "b131cf00328af222933886c6a31dd181e1417b4a2e6ef100d600be0b748b9e93",
         "size": 249312
       }
     }
