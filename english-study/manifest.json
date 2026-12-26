@@ -1,10 +1,10 @@
 {
-  "version": 20,
+  "version": 21,
   "file": "bundle.b64",
-  "iv": "/wKJjoumWjAbMD+R",
-  "sha256": "919badb373dbaa67d042038f95021aa176da56dfdb14361c08d58d139500e217",
-  "size": 37331,
-  "publishedAt": "2026-12-26T03:21:23Z",
+  "iv": "OBBRUA3w2fkkbHgj",
+  "sha256": "398cf80743fade1dfd7323956cf94f784e959ca6ef624bb14a331ab75e14f479",
+  "size": 38283,
+  "publishedAt": "2026-12-26T09:21:50Z",
   "videos": [
     {
       "idx": 0,
@@ -514,6 +514,126 @@
         "iv": "M38H6LBpykB4cHTA",
         "sha256": "1222140888d5daa8765aa975fb3afbc48fbdd489f61eea2e3eedee204b948cc1",
         "size": 105203
+      }
+    },
+    {
+      "idx": 34,
+      "id": "rE8a1i2p8Cs",
+      "title": "Bake Cookies with Me | Slow British English",
+      "channel": "English with Evie",
+      "duration": "19:08",
+      "durationSec": 1148,
+      "date": "20260416",
+      "pack": {
+        "file": "packs/rE8a1i2p8Cs.b64",
+        "iv": "wQ7RFmB/Fpls3dv3",
+        "sha256": "4889e2efb6833ad482bde79c4e332c973b03539beb3fb96e709d350e3b54e45c",
+        "size": 92186
+      }
+    },
+    {
+      "idx": 35,
+      "id": "wysdWQcV8_E",
+      "title": "This is Bath, England | Slow British English",
+      "channel": "English with Evie",
+      "duration": "16:25",
+      "durationSec": 985,
+      "date": "20260408",
+      "pack": {
+        "file": "packs/wysdWQcV8_E.b64",
+        "iv": "EJx3Q7BUBS0DHUSc",
+        "sha256": "69076fcd41333d5f2225493ba14b1647f84ca18976e221402dcb3134c8d40adc",
+        "size": 87817
+      }
+    },
+    {
+      "idx": 36,
+      "id": "kE1rlFMPBuc",
+      "title": "A Day of British Food | Slow English",
+      "channel": "English with Evie",
+      "duration": "16:38",
+      "durationSec": 998,
+      "date": "20260401",
+      "pack": {
+        "file": "packs/kE1rlFMPBuc.b64",
+        "iv": "6hyFx9vQO5pDs44B",
+        "sha256": "91299db44672512d677e7618d1c1f1f2d241e7ed2dded8502edc31ae02f3e49f",
+        "size": 80645
+      }
+    },
+    {
+      "idx": 37,
+      "id": "05vPagqJ7nM",
+      "title": "The UK in Spring | Slow British English Vlog",
+      "channel": "English with Evie",
+      "duration": "17:09",
+      "durationSec": 1029,
+      "date": "20260325",
+      "pack": {
+        "file": "packs/05vPagqJ7nM.b64",
+        "iv": "jnaOj6XHQ6QKWCp9",
+        "sha256": "04c5d22df4c74be484469a6609d853e278e487e0531f23c1d370b9ba0504e6bb",
+        "size": 91867
+      }
+    },
+    {
+      "idx": 38,
+      "id": "_24IEC8AuwU",
+      "title": "Let's go hiking in Sweden! | Slow British English",
+      "channel": "English with Evie",
+      "duration": "12:54",
+      "durationSec": 774,
+      "date": "20260318",
+      "pack": {
+        "file": "packs/_24IEC8AuwU.b64",
+        "iv": "wQICzFxRqc5rrIsY",
+        "sha256": "a94d5b51e8d91eb91e42ff9fc277aa49afeedab8745537c414b5afcb794b2b6c",
+        "size": 62131
+      }
+    },
+    {
+      "idx": 39,
+      "id": "gnUB8TVM-Y0",
+      "title": "A Day in Sweden | Slow British English",
+      "channel": "English with Evie",
+      "duration": "12:25",
+      "durationSec": 745,
+      "date": "20260311",
+      "pack": {
+        "file": "packs/gnUB8TVM-Y0.b64",
+        "iv": "JI/rPVwaKC2SSN6P",
+        "sha256": "3543bf67954fef6734cdd1a7a93b94d3cc141b9c936cf7b167d507f267fcab08",
+        "size": 62401
+      }
+    },
+    {
+      "idx": 40,
+      "id": "ohkDb6xNSas",
+      "title": "Life in a British Coastal Town | Slow British English",
+      "channel": "English with Evie",
+      "duration": "23:28",
+      "durationSec": 1408,
+      "date": "20260304",
+      "pack": {
+        "file": "packs/ohkDb6xNSas.b64",
+        "iv": "J9jfPThmo3a2lNNM",
+        "sha256": "8e5609d75ef638e9401a5f1e5fa3975b072b4e2265058a0ab9a61204f242cc33",
+        "size": 108128
+      }
+    },
+    {
+      "idx": 41,
+      "id": "VLYAF0Fv4UA",
+      "title": "My Favourite Youtube Channels in English | Slow British English Comprehensible Input",
+      "channel": "English with Evie",
+      "duration": "26:13",
+      "durationSec": 1573,
+      "date": "20260225",
+      "pack": {
+        "file": "packs/VLYAF0Fv4UA.b64",
+        "iv": "xMPeB5ME0yi3Jjla",
+        "sha256": "00a24ce26281deb03ea7195742c8870d72544f6a6bdbfe80e39e6ac16e0de5ea",
+        "size": 154904
       }
     }
   ]
