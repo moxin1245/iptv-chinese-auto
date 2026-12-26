@@ -1,10 +1,10 @@
 {
   "version": 16,
   "file": "bundle.b64",
-  "iv": "0AoYQbSccmhu+cql",
-  "sha256": "a908031d0b1eb74fa9a1d738aa5e1bc9f3e1edcdead39927bb58de56f77956b9",
-  "size": 33830,
-  "publishedAt": "2026-12-26T01:23:41Z",
+  "iv": "DMJvBuTijqD0XapB",
+  "sha256": "bb3a330132538172798b2167d2dbca1e9f230c4407f5be908e3e9c0fa5632add",
+  "size": 33835,
+  "publishedAt": "2026-12-26T01:27:01Z",
   "videos": [
     {
       "idx": 0,
@@ -16,8 +16,8 @@
       "date": "20261224",
       "pack": {
         "file": "packs/FM5rUTOtbrc.b64",
-        "iv": "i1EpqhZdveV+9aBU",
-        "sha256": "38fae3a7625eb6feddfa8ee3f6298ca04a99ae0d4ce34d5317ee335a13896417",
+        "iv": "+WoaosFSJWLacSKo",
+        "sha256": "9502be616b1ee79901e206c67ee47ead49803512a22a438bb9dad4ee909017ac",
         "size": 181452
       }
     },
@@ -31,8 +31,8 @@
       "date": "20261023",
       "pack": {
         "file": "packs/Fdjri_v_T58.b64",
-        "iv": "xI66NSFIoq6YgBsH",
-        "sha256": "7d0506bd4e923ddb2d5c9f494886bbb40a2655f87468c9f7a23969a3e05ec562",
+        "iv": "l52jKxPL1jKzFhi2",
+        "sha256": "d678058037d5134727900f3a0296941d6c1ca7cec0670aeb15fa93b400751a12",
         "size": 154711
       }
     },
@@ -46,8 +46,8 @@
       "date": "20261213",
       "pack": {
         "file": "packs/jUOGfhswxVI.b64",
-        "iv": "9miGfcmBaJD1PWAE",
-        "sha256": "f54eead36cad9aafff4bca1c0a46c9ee1c13676b438e930d0a082a2b8c58426d",
+        "iv": "uVa9QAPGT5kp4Azk",
+        "sha256": "7cb5c0d707a9a980ba3a95d5ef525ad6401e782849a16d0477a8e90f59ffcae1",
         "size": 126972
       }
     },
@@ -61,8 +61,8 @@
       "date": "20261128",
       "pack": {
         "file": "packs/Fx8WuhG6q3s.b64",
-        "iv": "omybjHa8pGi5Fdcy",
-        "sha256": "becf515681f8f6b197bbd1077e2d611545edba4722216ff4c1fa2f47dafc3b23",
+        "iv": "EMuj6xYmU+A1b/iX",
+        "sha256": "afa16a0e9debdbb71f0b2cd5174e74b93092c67e2ef062281a97b41b13cbe471",
         "size": 170213
       }
     },
@@ -76,8 +76,8 @@
       "date": "20261113",
       "pack": {
         "file": "packs/X90Z02hojbc.b64",
-        "iv": "bMlbTN/xugBlSe3K",
-        "sha256": "7cf62d8e4bec60fac3d5168c9d90f3fdef413957e8d2eabcc211679b1fdd284a",
+        "iv": "B5iLUJnDwcIxAlFz",
+        "sha256": "7a7db9b6c5b0a6e3952b26f9307c52846a72d2900c2261b5ab76aa34744ef302",
         "size": 102216
       }
     },
@@ -91,8 +91,8 @@
       "date": "20261106",
       "pack": {
         "file": "packs/wOHrMYlkk10.b64",
-        "iv": "wwH83Rwgbq6RedWu",
-        "sha256": "0513c2f1cdd42bffd50d0139477fe6d29ad79faa1ddee6bfdb3961758c531a0b",
+        "iv": "XXULNRMkysnzcAZw",
+        "sha256": "a378e166eb4e00389411826936e00d0a5eeaf0ddf583eff3b937aedac6698c29",
         "size": 279700
       }
     },
@@ -106,8 +106,8 @@
       "date": "20261030",
       "pack": {
         "file": "packs/AHMWfm4A5WE.b64",
-        "iv": "tY40lXV5oZlqx4xI",
-        "sha256": "21069506a9e924d5fae2e2fb46d723f47f49d5d1dfb5769292ad4933d950e042",
+        "iv": "pYHCMhyMH9yLOylD",
+        "sha256": "2e0818dab3f1aae8045a768dfa06e1c962214c4ea2abc0ce478adb6dd8f7a77c",
         "size": 96841
       }
     },
@@ -121,8 +121,8 @@
       "date": "20261017",
       "pack": {
         "file": "packs/54_c6HjgcNQ.b64",
-        "iv": "A6wo9CooTPgoCT3A",
-        "sha256": "6e26ea09a27110d04c57588a963c1970fb886af32d5690f0483e2de9d9f89e7d",
+        "iv": "R5QKlISnB7b5V8Bs",
+        "sha256": "40937d292f1079f788af45b250889a043a5e5a9a7a6fe6061e76c6db4dbb2140",
         "size": 143690
       }
     },
@@ -136,8 +136,8 @@
       "date": "20261009",
       "pack": {
         "file": "packs/xrMUxY5i71w.b64",
-        "iv": "H6fbqqcTJfOQKKO6",
-        "sha256": "c6915fbb6c5079ef216e721cdd8964b5a3011192b9f4e506250856400c838299",
+        "iv": "IZ2JHEdxYYY3v4kJ",
+        "sha256": "5ca127d3af6b9d1f1435f42162766b6228d43df9a0a3c692520bef58efc60802",
         "size": 143005
       }
     },
@@ -151,8 +151,8 @@
       "date": "20261002",
       "pack": {
         "file": "packs/VNKmbcQzAsQ.b64",
-        "iv": "YkWKBSQZ9qH42ekV",
-        "sha256": "9d0ff5e719e0dde689c76e116a236255d12a8ffed3b18a05a9cf8721dd17d4ff",
+        "iv": "RlaXlcb8rBQRuN6j",
+        "sha256": "273ec069f3cabd10adbaf61c59cce25d15b17ceeac9ebf5a18fe6ead737f082b",
         "size": 96365
       }
     },
@@ -166,8 +166,8 @@
       "date": "20260925",
       "pack": {
         "file": "packs/C4Acd_5itrA.b64",
-        "iv": "1ak6ssjqmfAh3y9c",
-        "sha256": "1cf2d0bcd9bd332160c79336558f90fed98ce94f27176a4f184de4bba21cfcca",
+        "iv": "rQ4XASG7/z+X1I8E",
+        "sha256": "e259b5f124d182ff09a89198414ed8b6a94a249a051824dcee074cc8dfba4f26",
         "size": 152597
       }
     },
@@ -181,8 +181,8 @@
       "date": "20260919",
       "pack": {
         "file": "packs/YaxO03y6akc.b64",
-        "iv": "UyH3p7VDORvGm5YB",
-        "sha256": "7cb7bacbca23bd6ef917c1970af3fac9b81759b5bacc33a8e88efbd366cbcd05",
+        "iv": "CuR2Osqekci3d8Af",
+        "sha256": "617830cd7a9726d4d66c9545e60e757e1c2f3753072e1eb6eeccddb4b13226a5",
         "size": 113732
       }
     },
@@ -196,8 +196,8 @@
       "date": "20260911",
       "pack": {
         "file": "packs/yWX0Ggpzw6M.b64",
-        "iv": "lI5uSy8pfwUElNAn",
-        "sha256": "27172dc5333a445a3c0a7301ab536d42e3208b596ae9e522975b16b6e14e1ad1",
+        "iv": "fwsQUSDk9B+0s6MN",
+        "sha256": "ee586448a71efd2706afcc0c540516fd737fa0dfa03108093a010d2ed6b77984",
         "size": 149765
       }
     },
@@ -211,8 +211,8 @@
       "date": "20260904",
       "pack": {
         "file": "packs/dWPHvgXLk0A.b64",
-        "iv": "VEO+fyw1CV2zAr1n",
-        "sha256": "fb4fc197c1a203527e43ad68a95f7c788c1c8e69be2609371ae995ac4d078471",
+        "iv": "9foFro226lfoUFth",
+        "sha256": "c68d9797690fce64f13e6f5359e4919fbe380c0684d9a957ed58a00ca1084469",
         "size": 85857
       }
     },
@@ -226,8 +226,8 @@
       "date": "20260828",
       "pack": {
         "file": "packs/iwTw7bC0OBU.b64",
-        "iv": "UcrwRef7lr8EDgQ4",
-        "sha256": "a16dc911065865a94c24a348d074080246288ad3ff0be4b4e2ded23268a510bf",
+        "iv": "f6ySZI+nP0YnAZyh",
+        "sha256": "477b568dcca566113b08cca2b0db316cb84ea63425a74f15d28374549cd4ee62",
         "size": 106548
       }
     },
@@ -241,8 +241,8 @@
       "date": "20260822",
       "pack": {
         "file": "packs/SkQzl3kO0cA.b64",
-        "iv": "05maHKlFTmoJF995",
-        "sha256": "dc021de189d6df69034690892a6ba24f14bbda08357db7f5a23615c5d685fb83",
+        "iv": "3/GPrY2Ie2COYRw8",
+        "sha256": "09574edfb9384c94cb23d543a452112c5a26539b1374439580d8646bd284fbe5",
         "size": 166038
       }
     },
@@ -256,8 +256,8 @@
       "date": "20260814",
       "pack": {
         "file": "packs/aP9fXhqI6vI.b64",
-        "iv": "CjKoELYsxSg0EnIs",
-        "sha256": "2613e8e0493c1a607e977a6635fd58f809398648ae45cc6e61116129624367b2",
+        "iv": "6abXoV7N13d0MSwh",
+        "sha256": "eac9ea4aa3077de534c65f1f049d56445f45d42c1e754d6805cde5c02ff8aeea",
         "size": 95817
       }
     },
@@ -271,8 +271,8 @@
       "date": "20260807",
       "pack": {
         "file": "packs/Vg9e0bMZMoI.b64",
-        "iv": "u7K3mfXl9TrggbdQ",
-        "sha256": "f11fe8dc851d3715126df4de8bc1de7c332fc6b9745ac365f064267c1af41f72",
+        "iv": "Uk1WyagwTDdzQLJy",
+        "sha256": "28ce98d709b3dfbebc031b6a72676b4464ac7f675f419dad272ea65e97a485d4",
         "size": 129770
       }
     }
