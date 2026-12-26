@@ -1,10 +1,10 @@
 {
-  "version": 13,
+  "version": 14,
   "file": "bundle.b64",
-  "iv": "jLOQ2x3ogM2pyCow",
-  "sha256": "33da2bb3a577ab2ee45a76deeeebc2f96d3d9c73f16b6dbcf8c1fefe1677db39",
-  "size": 29276,
-  "publishedAt": "2026-12-25T23:10:53Z",
+  "iv": "stqRWm7ul+Qx26Dj",
+  "sha256": "c0b93216b9678c088af94ee02afcba524545d23c9766ceedafc3443e32b99b41",
+  "size": 30343,
+  "publishedAt": "2026-12-26T00:21:13Z",
   "videos": [
     {
       "idx": 0,
@@ -154,6 +154,126 @@
         "iv": "2WUNEifiRkryC/du",
         "sha256": "16e738e1895745c663e6d5ca7f0b91e3ae7241512529ab186ae5a3fe286a11fd",
         "size": 91806
+      }
+    },
+    {
+      "idx": 10,
+      "id": "C4Acd_5itrA",
+      "title": "I'm moving to Canada",
+      "channel": "English with Evie",
+      "duration": "23:27",
+      "durationSec": 1407,
+      "date": "20260925",
+      "pack": {
+        "file": "packs/C4Acd_5itrA.b64",
+        "iv": "HuBIPrXmBtxVntgR",
+        "sha256": "5bde2b249d2ac4602626fc79d47be4de730828e14fd15c8386aa056f179a6ea5",
+        "size": 143674
+      }
+    },
+    {
+      "idx": 11,
+      "id": "YaxO03y6akc",
+      "title": "a chat in English while I paint my nails",
+      "channel": "English with Evie",
+      "duration": "16:41",
+      "durationSec": 1001,
+      "date": "20260919",
+      "pack": {
+        "file": "packs/YaxO03y6akc.b64",
+        "iv": "w0dSPWUES8XNQp05",
+        "sha256": "bffa137d4d8968cd62bc3a543ac8b39876831ff4f3c41114c4f5084769ad3d7e",
+        "size": 108129
+      }
+    },
+    {
+      "idx": 12,
+      "id": "yWX0Ggpzw6M",
+      "title": "Should you choose an English name? | The English Podcast",
+      "channel": "English with Evie",
+      "duration": "21:27",
+      "durationSec": 1287,
+      "date": "20260911",
+      "pack": {
+        "file": "packs/yWX0Ggpzw6M.b64",
+        "iv": "nuckFvZwfCznYq97",
+        "sha256": "398c78c866ccace05059d365c69196ab169bd5fb8e2276df564c67c46dfb7e4a",
+        "size": 140433
+      }
+    },
+    {
+      "idx": 13,
+      "id": "dWPHvgXLk0A",
+      "title": "What I Eat in a Day in Spain",
+      "channel": "English with Evie",
+      "duration": "12:09",
+      "durationSec": 729,
+      "date": "20260904",
+      "pack": {
+        "file": "packs/dWPHvgXLk0A.b64",
+        "iv": "1FlOD7/aa6bgfRQo",
+        "sha256": "ea83f85ed4cad6c705a074589cec550091def079d154aaa4d51ea003b128b689",
+        "size": 81703
+      }
+    },
+    {
+      "idx": 14,
+      "id": "iwTw7bC0OBU",
+      "title": "Watching the Eclipse in Spain",
+      "channel": "English with Evie",
+      "duration": "14:00",
+      "durationSec": 840,
+      "date": "20260828",
+      "pack": {
+        "file": "packs/iwTw7bC0OBU.b64",
+        "iv": "o1dAjDRNQL3fzLe8",
+        "sha256": "38988ffd21829ae46b2a048c2cc709248ca3cf6cb79f0356282e6978ccff6fc0",
+        "size": 101384
+      }
+    },
+    {
+      "idx": 15,
+      "id": "SkQzl3kO0cA",
+      "title": "The best TV shows to learn English",
+      "channel": "English with Evie",
+      "duration": "22:34",
+      "durationSec": 1354,
+      "date": "20260822",
+      "pack": {
+        "file": "packs/SkQzl3kO0cA.b64",
+        "iv": "hVA9v7HDB6Dhzjf7",
+        "sha256": "fc19bd8d56277a86a1d74849b2611902e741d20c9eb1b7fe919401f270eeb6c8",
+        "size": 156294
+      }
+    },
+    {
+      "idx": 16,
+      "id": "aP9fXhqI6vI",
+      "title": "Is your Accent in English a Problem? | The English Podcast",
+      "channel": "English with Evie",
+      "duration": "13:14",
+      "durationSec": 794,
+      "date": "20260814",
+      "pack": {
+        "file": "packs/aP9fXhqI6vI.b64",
+        "iv": "5KoEnI7S0T722rTR",
+        "sha256": "7422efdde532bfb8f741b8ae14f2387bff6f7799ef3c670a21e7285ab00d50b0",
+        "size": 90589
+      }
+    },
+    {
+      "idx": 17,
+      "id": "Vg9e0bMZMoI",
+      "title": "Learn English while Trying British Snacks",
+      "channel": "English with Evie",
+      "duration": "19:04",
+      "durationSec": 1144,
+      "date": "20260807",
+      "pack": {
+        "file": "packs/Vg9e0bMZMoI.b64",
+        "iv": "XR2f5VEycVkMNSts",
+        "sha256": "fd8eeecfcf842c8bddb888fd59c9dbf8d4125312f762b5ff2f1831167abca51d",
+        "size": 123383
       }
     }
   ]
