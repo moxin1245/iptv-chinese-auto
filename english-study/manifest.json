@@ -1,10 +1,10 @@
 {
-  "version": 32,
+  "version": 33,
   "file": "bundle.b64",
-  "iv": "XLcgS7KQWKu50MWP",
-  "sha256": "18cfe2302a1e51266cf3599a90a6344cf53694a262c5704f5eed4a482ba55802",
-  "size": 48814,
-  "publishedAt": "2026-12-27T09:23:19Z",
+  "iv": "UQNANQXG1uFiAsCT",
+  "sha256": "5b6d71bc52505a71be5f957cdf6ed9cefeec8fc93e6452ee7a8ec770ce286264",
+  "size": 49517,
+  "publishedAt": "2026-12-27T09:31:40Z",
   "videos": [
     {
       "idx": 0,
